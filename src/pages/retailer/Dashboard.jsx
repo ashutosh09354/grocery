@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { ArrowRight, CheckCircle2, ChevronRight, Headphones, LockKeyhole, MapPin, MessageCircle, Package, ShieldCheck, Star, Truck, Users } from "lucide-react";
 import { Link } from "react-router-dom";
 import ProductCard from "../../components/ProductCard";
@@ -25,6 +25,8 @@ const suppliers = [
 ];
 
 export default function Dashboard() {
+  const [showAllCategories, setShowAllCategories] = useState(false);
+
   return (
     <main className="screenshot-retailer-home">
       <section className="screenshot-main-grid">
@@ -46,14 +48,27 @@ export default function Dashboard() {
       </section>
 
       <section className="screenshot-category-section">
-        <div className="screenshot-heading"><h2>Browse by category</h2><Link to="/marketplace">View All <ArrowRight size={14}/></Link></div>
-        <div className="screenshot-category-row">
+        <div className="screenshot-heading">
+          <div className="category-heading-title">
+            <h2>Browse by category</h2>
+            <button
+              type="button"
+              className="category-view-more"
+              onClick={() => setShowAllCategories((visible) => !visible)}
+              aria-label={showAllCategories ? "Show fewer categories" : "Show more categories"}
+              aria-expanded={showAllCategories}
+            >
+              <ChevronRight size={18} />
+            </button>
+          </div>
+          <Link to="/marketplace">View All <ArrowRight size={14}/></Link>
+        </div>
+        <div className={`screenshot-category-row${showAllCategories ? " expanded" : ""}`}>
           {cats.map(([name,key,emoji]) => (
             <Link to={`/marketplace?category=${encodeURIComponent(name)}`} className="round-category" key={name}>
               <div className="round-cat-image">{emoji}</div><b>{name}</b>
             </Link>
           ))}
-          {/* <Link to="/marketplace" className="round-category view-all-round"><div className="round-cat-arrow"><ChevronRight size={30}/></div><b>View All</b></Link> */}
         </div>
       </section>
 

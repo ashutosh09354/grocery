@@ -753,15 +753,34 @@ export default function Topbar({ role, onMenu }) {
             display: none;
           }
 
-          .market-topbar .market-head-action {
-            padding-left: 5px;
-            padding-right: 5px;
+          .market-topbar .market-head-action,
+          .market-topsearches {
+            display: none;
           }
 
-          .market-topsearches {
-            justify-content: flex-start;
-            overflow-x: auto;
+          .market-topbar .market-logo {
+            display: none;
           }
+
+          .market-topbar .market-head-action.cart {
+            display: flex;
+          }
+
+          .market-topbar .results-searchbar {
+            flex: 0 1 calc(100% - 104px);
+            width: calc(100% - 104px);
+            max-width: 230px;
+            min-width: 0;
+          }
+
+          .market-topbar .results-searchbar .result-search-input > button:last-child {
+            display: none;
+          }
+
+          .market-topbar .results-searchbar .result-search-input {
+            height: 52px !important;
+          }
+
         }
       `}</style>
 

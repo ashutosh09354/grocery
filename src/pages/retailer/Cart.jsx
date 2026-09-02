@@ -16,7 +16,7 @@ export default function Cart() {
   const total = cart.reduce((sum, item) => sum + item.product.price * item.qty, 0);
 
   return (
-    <main className="content">
+    <main className="content cart-page">
       <PageHeader eyebrow="PURCHASE" title="Your cart" subtitle={`${itemCount} items selected for wholesale order.`} />
       {!cart.length ? (
         <div className="empty"><ShoppingCart size={42}/><h2>Your cart is empty</h2><p>Add products from the marketplace.</p><Link className="primary" to="/marketplace">Browse products</Link></div>
