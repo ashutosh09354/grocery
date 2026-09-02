@@ -1,0 +1,50 @@
+export const suppliers = [
+  {
+    id: "freshmart",
+    name: "FreshMart Wholesale",
+    city: "Delhi",
+    state: "Delhi",
+    rating: 4.7,
+    reviews: 482,
+    response: "98%",
+    verified: true,
+    categories: ["Grocery", "Beverages", "Snacks", "Dairy", "Cooking Oil"],
+    description: "Wholesale grocery supplier serving retail stores with everyday FMCG products and bulk order support.",
+    minimumOrder: "₹2,000",
+    delivery: "Pan-India delivery available",
+    phone: "+91 98765 43210",
+    email: "sales@freshmart.in"
+  },
+  {
+    id: "balaji",
+    name: "Shree Balaji Distributors",
+    city: "Gurugram",
+    state: "Haryana",
+    rating: 4.5,
+    reviews: 316,
+    response: "94%",
+    verified: true,
+    categories: ["Grocery", "Beverages", "Snacks"],
+    description: "Distributor for grocery and convenience products for neighborhood retailers.",
+    minimumOrder: "₹2,500",
+    delivery: "North India delivery",
+    phone: "+91 98765 12345",
+    email: "sales@balajidistributors.in"
+  },
+  {
+    id: "metro",
+    name: "Metro Food Suppliers",
+    city: "Noida",
+    state: "Uttar Pradesh",
+    rating: 4.4,
+    reviews: 205,
+    response: "91%",
+    verified: true,
+    categories: ["Grocery", "Dairy", "Household & Cleaning"],
+    description: "Retail supply partner focused on high-turnover grocery and household essentials.",
+    minimumOrder: "₹1,500",
+    delivery: "Delhi NCR delivery",
+    phone: "+91 98765 67890",
+    email: "sales@metrofoods.in"
+  }
+];
