@@ -627,7 +627,7 @@ export default function Topbar({ role, onMenu }) {
 
         .market-topsearches {
           width: 100%;
-          min-height: 32px;
+          min-height: 42px;
 
           box-sizing: border-box;
 
@@ -635,28 +635,46 @@ export default function Topbar({ role, onMenu }) {
           align-items: center;
           justify-content: center;
 
-          gap: 9px;
+          gap: 14px;
 
-          padding: 5px 15px;
+          padding: 8px 24px;
 
-          background: #fff;
+          background: linear-gradient(180deg, #ffffff, #f8fbf9);
 
-          border-bottom: 1px solid #e5e7eb;
+          border-bottom: 1px solid #dfeae1;
 
           white-space: nowrap;
           overflow: hidden;
         }
 
         .market-topsearches a {
-          color: #4b5563;
+          color: #315c3d;
 
           text-decoration: none;
 
-          font-size: 13px;
+          font-size: 14px;
+          font-weight: 600;
+          line-height: 1.4;
+          transition: color .15s, background .15s;
+          padding: 4px 7px;
+          border-radius: 6px;
         }
 
         .market-topsearches a:hover {
-          color: #075ca8;
+          color: #08753d;
+          background: #eaf6ed;
+        }
+
+        .market-topsearches b {
+          color: #173d25;
+          font-size: 14px;
+          font-weight: 800;
+        }
+
+        .market-topsearches span {
+          color: #9bb2a1;
+          font-size: 13px;
+          font-weight: 700;
         }
 
         /* ================================

@@ -63,6 +63,8 @@ function RouterView({ role, onRoleChange, onLogout }) {
           <Route path="/about" element={<InfoPage type="about" />} />
           <Route path="/returns" element={<InfoPage type="returns" />} />
           <Route path="/shipping" element={<InfoPage type="shipping" />} />
+      <Route path="/disclaimer" element={<InfoPage type="disclaimer" />} />
+      <Route path="/grievance" element={<InfoPage type="grievance" />} />
           <Route path="/faq" element={<InfoPage type="faq" />} />
 
           {role === "wholesaler" ? (

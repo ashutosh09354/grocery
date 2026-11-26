@@ -44,7 +44,7 @@ export default function Cart() {
             <div><span>Delivery</span><b>Free</b></div>
             <hr />
             <div className="total"><span>Total</span><strong>₹{total.toLocaleString()}</strong></div>
-            <button className="primary full" onClick={() => navigate("/payment")}>Proceed to payment <ArrowRight size={17}/></button>
+            <button className="primary full" onClick={() => navigate("/payment")}>Place order <ArrowRight size={17}/></button>
           </aside>
         </div>
       )}
